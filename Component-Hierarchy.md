@@ -1,55 +1,54 @@
-Root 
+**Nav Bar**  
+    Lef Nav 
+    Right Nav
 
-   App 
+**Main**
+  Nav Bar
+  MainBody  
+    Header 
+    Category Options 
+      Category (each will link to /taskform/describe
+    Search Bar (links to /taskform/describe)
 
-     Main 
+**Dashboard** 
+  Search Bar 
+  Tasks 
+    Task 
+  Category Options 
+    Category Options   
 
-       Option Buttons 
+**Form Header** 
+  Form Menu 
+  Guarantee Bar 
 
-          Moving 
+**DescribeTask** 
+  SurveyForm(has form and continue button. Continue butt      on changes the way it renders)
+  LocationForm(similar as above) 
+  DetailsForm  
+  Tell Details  
 
-          Cleaning
+**PickTasker** 
+  Date Options 
+    Date 
+  TaskerIndex 
+    Tasker 
+      TaskerNav 
+      TaskDetails   
 
-           Furnacing 
+**TaskerSchedule ** 
+  Date Options 
+    Date 
+  TimeOptions 
+    Time 
 
-        Search  
+**Profile** 
+  Comments 
+    Comment 
+      Rating 
+  
+    
 
 
-Everything below is rendered from either option Buttons or search 
+ 
 
-
-Form 
-
-  Location form 
-
-  Details form 
-
-  Submit button 
-
-    Results 
-
-      Date selector
-
-      Tasker box
-
-         Intorduction 
-
-         Body 
-
-         Book button 
-
-           Calendar 
-
-         View button 
-
-            Body 
-
-            Comments 
-
-               Comment 
-
-                  Title
-
-                  Body 
-
-                  Rating 
+      
