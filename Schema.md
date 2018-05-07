@@ -56,10 +56,12 @@ has_many
   belongs_to 
     tasker 
 
+
 **Category ** 
   title 
   has_many 
     taskers 
+
     
 **Location** 
   title 
