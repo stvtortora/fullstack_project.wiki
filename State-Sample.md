@@ -1,4 +1,5 @@
 {
+
 entities {
   task: { 
     id: 1,
@@ -8,12 +9,14 @@ entities {
     taskerId: 4, 
     requesterId: 3
   }, 
+  
   comments: {
     4 { 
       body: some text, 
       taskerId: 4, 
     }, 
   } 
+  
   taskersindex: {
     3: {
       name: Steven, 
@@ -25,27 +28,32 @@ entities {
       timeslotIds: [3,4,5,6]
     }, 
   }, 
+  
   categories: {
     2: {
       name: Mounting
     },
   }, 
+  
   locations: {
     7: {
       name: NewYork
     }
   }, 
+  
   currentuser: {
    name: Bob, 
    taskIds: [3,4,5,6]
   }
 }  
-ui: {
 
-} 
-errors: {
-} 
-session {
+  ui: {
+
+  } 
+
+  errors: {
+  } 
+  session {
   id: 6
-}
+  }
 }
