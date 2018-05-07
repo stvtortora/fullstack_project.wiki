@@ -58,9 +58,10 @@ has_many
 
 
 **Category ** 
-  title 
+  
+title 
   has_many 
-    taskers 
+   taskers 
 
     
 **Location** 
