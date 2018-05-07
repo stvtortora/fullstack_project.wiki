@@ -22,6 +22,7 @@ entities {
       name: Steven, 
       bio: some text,
       tasks completed: 5      commentIds: [2,3,4], 
+      
       //after clicking for more
       showDetails: true/false, 
       tasks completed: 5,  
@@ -53,6 +54,7 @@ entities {
 
   errors: {
   } 
+  
   session {
   id: 6
   }
